@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { X, Play, Pause, SkipForward, CheckCircle2, ShieldCheck, RotateCcw } from 'lucide-react';
 import type { RunnerQueueItem } from '../types';
+import { ExerciseVisual } from '../components/ExerciseVisual';
 
 interface Props {
   title: string;
@@ -254,6 +255,9 @@ export function SessionRunner({ title, type, items, onClose, onComplete }: Props
               <p className="text-sm text-[#9A9CA3]">
                 {phase === 'rest' ? `Next: Set ${setNum} — ${current.title}` : current.subtitle}
               </p>
+              <div className="pt-2 max-w-sm mx-auto">
+                <ExerciseVisual id={current.id} title={current.title} kind={current.kind} compact />
+              </div>
             </div>
 
             {/* Big Timer / Rep display */}

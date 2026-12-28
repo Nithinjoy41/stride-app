@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Play, ShieldAlert, X } from 'lucide-react';
 import type { Exercise, RunnerQueueItem } from '../types';
 import { AreaBadge } from '../components/ui';
+import { ExerciseVisual } from '../components/ExerciseVisual';
 import { exerciseToQueue } from './Today';
 
 interface Props {
@@ -70,6 +71,7 @@ export function Rehab({ exercises, onStartExercise }: Props) {
                 </span>
               </div>
               <h3 className="font-display text-lg font-semibold text-[#F4F3EF] group-hover:text-white">{ex.title}</h3>
+              <ExerciseVisual id={ex.id} title={ex.title} kind="rehab" compact />
               <p className="text-xs text-[#9A9CA3] leading-relaxed">{ex.summary}</p>
             </div>
 
@@ -122,6 +124,7 @@ export function Rehab({ exercises, onStartExercise }: Props) {
             </div>
 
             <div className="p-5 space-y-5 max-h-[70vh] overflow-y-auto">
+              <ExerciseVisual id={selected.id} title={selected.title} kind="rehab" />
               <p className="text-sm text-[#D6D6D2] leading-relaxed">{selected.summary}</p>
 
               <div className="grid grid-cols-3 gap-2 text-center">

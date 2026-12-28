@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Play, MapPin, Clock, AlertTriangle, RefreshCw, X } from 'lucide-react';
 import type { FootballDrill, Readiness, RunnerQueueItem } from '../types';
 import { SafetyPill } from '../components/ui';
+import { ExerciseVisual } from '../components/ExerciseVisual';
 import { drillToQueue } from './Today';
 
 interface Props {
@@ -93,6 +94,7 @@ export function Football({ drills, readiness, onStartDrill }: Props) {
                 </div>
 
                 <h3 className="font-display text-lg font-semibold text-[#F4F3EF]">{drill.title}</h3>
+                <ExerciseVisual id={drill.id} title={drill.title} kind="football" compact />
                 <p className="text-xs text-[#9A9CA3] leading-relaxed">{drill.summary}</p>
 
                 {drill.safety.reasons.length > 0 && (
@@ -167,6 +169,7 @@ export function Football({ drills, readiness, onStartDrill }: Props) {
             </div>
 
             <div className="p-5 space-y-5 max-h-[70vh] overflow-y-auto">
+              <ExerciseVisual id={selected.id} title={selected.title} kind="football" />
               <p className="text-sm text-[#D6D6D2] leading-relaxed">{selected.summary}</p>
 
               <div className="flex flex-wrap gap-2 text-xs text-[#9A9CA3]">
