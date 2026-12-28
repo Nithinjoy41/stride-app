@@ -1,0 +1,12 @@
+{
+	"appId": "com.stride.local",
+	"appName": "STRIDE",
+	"webDir": "dist",
+	"server": {
+		"cleartext": true,
+		"androidScheme": "http"
+	},
+	"android": {
+		"allowMixedContent": true
+	}
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+backend/data/
+app/android/local.properties
+app/android/.gradle/
+app/android/app/build/
+app/android/build/
+app/android/app/src/main/assets/public/
+.DS_Store
+Thumbs.db

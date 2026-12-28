@@ -1,0 +1,16 @@
+{
+  "name": "stride-backend",
+  "version": "1.0.0",
+  "description": "Local-only shared backend for STRIDE (web + Android APK)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "reset-db": "node -e \"import fs from 'node:fs'; fs.rmSync('./data/stride.db', { force: true }); console.log('DB reset. Restart server to re-seed.');\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "STRIDE",
+  "short_name": "STRIDE",
+  "description": "Local-only APT, hip, groin & hamstring rehab + football training app",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0C0E",
+  "theme_color": "#0B0C0E",
+  "icons": []
+}
